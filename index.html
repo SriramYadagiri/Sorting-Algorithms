@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Algorithms</title>
+    <script src="algorithms.js"></script>
+</head>
+<body>
+    <canvas id = "canvas" width = "800" height = "400"></canvas>
+    <br>
+    <label for="size">Size of Array: </label>
+    <br>
+    <p id="displaySize">20</p>
+    <input id="size" name="size" type="range" min="20" max="500" value="20">
+    <br>
+    <label for="algos">Choose an algorithm:</label>
+    <select id="algos" name="algos">
+        <option value="bubble">Bubble Sort</option>
+        <option value="selection">Selection Sort</option>
+        <option value="insertion">Insertion Sort</option>
+        <option value="cocktail">Cocktail Sort</option>
+        <option value="gnome">Gnome Sort</option>
+        <option value="bogo">Bogo Sort</option>
+    </select>
+    <br>
+    <input type="button" value="Run" id="run">
+    <script src="index.js"></script>
+</body>
+</html>
